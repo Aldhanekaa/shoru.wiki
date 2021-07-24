@@ -16,8 +16,8 @@ requires content
 `name` (optional) : The custom name for the url
 
 response: 
-```json
-{
+```ts
+interface RespI {
      message: string;
      status: 'success' | 'error' | 'server-error';
      url?: string;
