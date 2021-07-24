@@ -6,7 +6,8 @@ Our API is totally free, but unfortunately we haven't supported for GraphQL yet 
 
 here is the route end point;
 
-`content: application/json`
+`content`: `application/json`
+`method`: `POST`
 
 https://shoru.vercel.app/api/add
 
@@ -24,3 +25,5 @@ interface RespI {
      name?: string; // your given name content 
 }
 ```
+
+then you can open `https://shoru.vercel.app/[url_name]` to automatically direct you to your url or you can open https://shoru.vercel.app/view/[url_name] to view info about what url you will redirect to.
